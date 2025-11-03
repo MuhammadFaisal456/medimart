@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "501316526237",
+    "project_id": "medimart-8a390",
+    "storage_bucket": "medimart-8a390.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:501316526237:android:f0c852b83666defe423474",
+        "android_client_info": {
+          "package_name": "com.example.medimart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGiYVGP6fz2abzS__-tf5OA2Y5nSw18Fk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
